@@ -23,7 +23,7 @@ public class Utils {
 
         if(req == null){
 
-            fos = new PrintStream(new FileOutputStream("all_tests_logs.txt")); // append flag= true --> same file will be used for all requests
+            fos = new PrintStream(new FileOutputStream("all_tests_logs.txt")); // append flag=true --> same file will be used for all requests
 
             req = new RequestSpecBuilder()
                     .setBaseUri(getGlobalValues("baseURL"))
